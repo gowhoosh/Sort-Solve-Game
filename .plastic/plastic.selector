@@ -1,0 +1,3 @@
+repository "DATASTRUCT Game/DATASTRUCT Game@18968345496039@cloud"
+  path "/"
+    smartbranch "/main"
